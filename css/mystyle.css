@@ -1,0 +1,5 @@
+* { font-size:50px;	text-align:center;	margin:auto;	font-family:Cambria;}
+body {background-color:Plum;}
+.nav { background-color:black;}
+.nav a { color:white;	text-decoration:none;	margin:5%;}
+h2 { border:solid;	width:60%;	padding:2%;	border-radius:30px;}
